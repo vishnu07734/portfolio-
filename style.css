@@ -253,6 +253,28 @@ footer{
     border-top:1px solid rgba(255,255,255,0.08);
     color:#94a3b8;
 }
+.social-links{
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.social-links a{
+    text-decoration: none;
+    padding: 12px 22px;
+    border-radius: 8px;
+    background: #111;
+    color: white;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover{
+    background: #4f46e5;
+    transform: translateY(-3px);
+}
 
 /* RESPONSIVE */
 

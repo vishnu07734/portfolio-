@@ -94,7 +94,15 @@ nav{
     font-size:4rem;
     margin-bottom:10px;
 }
-
+.hero-text h1:hover{
+    transition:0.8s;
+    transform:translateY(-5px);
+}
+.hero-text h2:hover{
+    
+    transition:0.8s;
+    transform:translateY(-5px);
+}
 .hero-text h2{
     color:#cbd5e1;
     margin-bottom:20px;
@@ -150,6 +158,10 @@ nav{
     border-radius:20px;
     border:4px solid #38bdf8;
     box-shadow:0 0 30px rgba(56,189,248,0.4);
+}
+.hero-image:hover{
+    transform: translateY(-5px);
+    transition:0.5s ;
 }
 
 /* SECTION TITLE */
